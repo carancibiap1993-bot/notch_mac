@@ -1,5 +1,10 @@
 # Notch — la Isla Dinámica del iPhone, en el notch del Mac
 
+[![Descargar](https://img.shields.io/badge/Descargar-Notch.zip-7c6cff?style=for-the-badge&logo=apple)](https://github.com/carancibiap1993-bot/notch_mac/releases/latest/download/Notch.zip)
+![macOS 13+](https://img.shields.io/badge/macOS-13%2B-black?style=flat-square) ![Swift](https://img.shields.io/badge/SwiftUI-orange?style=flat-square&logo=swift&logoColor=white) ![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green?style=flat-square)
+
+> 🇬🇧 **Dynamic Island for your MacBook notch** — music controls, file shelf, battery and a shift countdown. Free, open source, never covers your menu bar.
+
 ![Notch](docs/notch.png)
 
 App gratuita para macOS que convierte el notch del MacBook en una **Isla Dinámica** como la del iPhone. Muestra lo que está pasando en segundo plano sin tapar nunca la barra de menús.
